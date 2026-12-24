@@ -1,0 +1,18 @@
+{
+  "source_revision": "c774ba6640c3345beea261335c7252387323e88a",
+  "taken_on": "2026-12-24",
+  "redactions": [
+    "One storage product name was replaced with a generic term in three files."
+  ],
+  "files": {
+    "skills/identify-where/SKILL.md": "bdd13a5ac10ff1195c9ce90351a99e21e1a98379d4bb2b06e348a9a95e22c15d",
+    "skills/spec-architect-critics/SKILL.md": "f7e7846cd78aa43800dd91ebbbc9afa171eba021d941acbf9d3153dd50866adc",
+    "skills/spec-architect-initial/SKILL.md": "ec787ed4d357b84edb9a92bf3fd58369332a954bbb50c6ddbf79f1b9feb8fe22",
+    "skills/spec-architect-initial/references/incompatibility-assessment.md": "6828f2f8d5285d91b48095a0edc712eefe390d449a511a287beb6cae4afbd4e9",
+    "skills/spec-work-tour/references/standalone-engineering-decisions.md": "777f5cbcd1243425f7dc1b674de15db05bdb21015ebbe7cd16190dc085872edc",
+    "skills/spec-write/SKILL.md": "50b278f5035b5d984735084b470b63312701e30958322c0f32350fa919cd5afd",
+    "skills/spec-write/references/compact-single-pass.md": "568da7a891b909feb89fcbdd73dc8ecb972bb5f37a4f12605d2370cf2e583698",
+    "skills/spec-write/references/outcome-contract.md": "8d9e68b5af37a30353747834ecfda5f46012c58f7d38cbbb45179f47727927fb",
+    "skills/spec-write/references/prepare-package.md": "07d0c406493032920e49902411b5276e46b3c2af097da504e946efd5eaf8e6ef"
+  }
+}

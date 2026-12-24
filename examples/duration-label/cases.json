@@ -1,0 +1,10 @@
+[
+  { "input": 0, "expected": "0m" },
+  { "input": 45, "expected": "0m" },
+  { "input": 90, "expected": "1m" },
+  { "input": 3599, "expected": "59m" },
+  { "input": 3600, "expected": "1h" },
+  { "input": 3900, "expected": "1h 5m" },
+  { "input": 90000, "expected": "25h" },
+  { "input": -60, "expected": "throws RangeError" }
+]
